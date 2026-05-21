@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя Визитка</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+
+            /* Фоновая картинка */
+            background-image: url("back.jpg");
+
+            /* Настройки фона */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+
+            text-align: center;
+            padding: 50px;
+            color: white;
+        }
+
+        /* Затемнение для читаемости */
+        .overlay {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 30px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        h1 {
+            color: white;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid white;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        .social-links a.VK { background: #3b5998; }
+        .social-links a.Twitch { background: #9a06df; }
+        .social-links a.Telegram { background: #1DA1F2; }
+
+        .gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="overlay">
+
+        <h1>Привет, я [Юппа]</h1>
+
+        <img src="profile.jpg" alt="Мое фото" class="profile-pic">
+
+        <div class="social-links">
+            <a href="https://vk.com/yuppievtuber" target="_blank" class="VK">VK</a>
+            <a href="https://www.twitch.tv/yuppie_vt_" target="_blank" class="Twitch">Twitch</a>
+            <a href="https://t.me/yuppie_vt" target="_blank" class="Telegram">Telegram</a>
+        </div>
+
+        <h2>Арты со мной</h2>
+
+        <div class="gallery">
+            <img src="yuppie1.png" alt="Картинка 1">
+            <img src="yuppie2.jpg" alt="Картинка 2">
+            <img src="yuppie3.jpg" alt="Картинка 3">
+        </div>
+
+    </div>
+
+</body>
+</html>
